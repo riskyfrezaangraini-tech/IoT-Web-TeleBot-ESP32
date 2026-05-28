@@ -1,0 +1,6 @@
+{
+  "name": "Smart Home IoT 4 Relay Dashboard",
+  "description": "Sistem IoT monitoring sensor DHT11/22 & kontrol 4 relay dengan ESP32, Telegram Bot, dan Web Dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
